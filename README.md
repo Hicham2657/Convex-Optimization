@@ -1,4 +1,4 @@
-# Convex Optimization Course Repository
+# Convex Optimization 
 
 This repository contains materials for the convex optimization class (Optimisation numérique) taught by Hamza Ennaji at Ensimag (2026).
 
